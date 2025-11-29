@@ -22,3 +22,5 @@ npm install
 Проверить себя можно запустив команду `npm run test`.
 
 После выполнения задания создайте pull request с решением.
+
+git checkout -b <av.kirpa>/<task-flexbox>
